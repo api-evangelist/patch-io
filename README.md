@@ -64,7 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Patch is an API-first climate platform that helps companies procure carbon credits and removals, run climate strategy programs, and embed climate action into their own products. The core Patch API exposes carbon projects, estimates, and orders so developers can build offset purchase flows directly into checkouts, accounting systems, and ESG products. Patch also runs Radius (network-based impact acceleration), Offtake (climate tech funding and long-term credit access), and an RFP tool for carbon credit procurement. Official SDKs are available for Node.js, Python, Ruby, and other languages, and the API is documented with an OpenAPI 3 spec and Swagger UI.
+Patch is an API-first climate platform that helps companies procure carbon
+credits and removals, run climate strategy programs, and embed climate action
+into their own products. The core Patch API exposes carbon projects,
+estimates, and orders so developers can build offset purchase flows directly
+into checkouts, accounting systems, and ESG products. Patch also runs Radius
+(network-based impact acceleration), Offtake (climate tech funding and
+long-term credit access), and an RFP tool for carbon credit procurement.
+Official SDKs are available for Node.js, Python, Ruby, and other languages, and
+the API is documented with an OpenAPI 3 spec and Swagger UI.
 
 **Areas:** Climate · Carbon Credits · Carbon Removal · Offsets · API-First · Embedded Climate · Marketplace · Sustainability · OpenAPI · SDK
 
@@ -87,7 +95,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Patch Io Agentic Access](https://apis.io/agentic-access/patch-io/patch-io-agentic-access/)
+- [Patch Agentic Access](https://apis.io/agentic-access/patch-io/patch-io-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -101,8 +109,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Patch Io Order Structure](https://apis.io/json-structure/patch-io/patch-io-order-structure/)
-- [Patch Io Project Structure](https://apis.io/json-structure/patch-io/patch-io-project-structure/)
+- [Patch Order Structure](https://apis.io/json-structure/patch-io/patch-io-order-structure/)
+- [Patch Project Structure](https://apis.io/json-structure/patch-io/patch-io-project-structure/)
 
 #### JSON-LD (1)
 
@@ -120,9 +128,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Patch Io Create Order Example](https://apis.io/examples/patch-io/patch-io-create-order-example/)
-- [Patch Io Place Order Example](https://apis.io/examples/patch-io/patch-io-place-order-example/)
-- [Patch Io Retrieve Projects Example](https://apis.io/examples/patch-io/patch-io-retrieve-projects-example/)
+- [Patch Create Order Example](https://apis.io/examples/patch-io/patch-io-create-order-example/)
+- [Patch Place Order Example](https://apis.io/examples/patch-io/patch-io-place-order-example/)
+- [Patch Retrieve Projects Example](https://apis.io/examples/patch-io/patch-io-retrieve-projects-example/)
 
 #### Collections (5)
 
@@ -145,52 +153,56 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Patch Io Authentication](https://apis.io/security/patch-io/patch-io-authentication/)
-- [Patch Io Domain Security](https://apis.io/security/patch-io/patch-io-domain-security/)
-- [Patch Io Vulnerability Disclosure](https://apis.io/security/patch-io/patch-io-vulnerability-disclosure/)
+- [Patch Authentication](https://apis.io/security/patch-io/patch-io-authentication/)
+- [Patch Domain Security](https://apis.io/security/patch-io/patch-io-domain-security/)
+- [Patch Vulnerability Disclosure](https://apis.io/security/patch-io/patch-io-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Patch Io Plans Pricing](https://apis.io/plans/patch-io/patch-io-plans-pricing/)
+- [Patch Plans Pricing](https://apis.io/plans/patch-io/patch-io-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Patch Io Rate Limits](https://apis.io/rate-limits/patch-io/patch-io-rate-limits/)
+- [Patch Rate Limits](https://apis.io/rate-limits/patch-io/patch-io-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Patch Io Finops](https://apis.io/finops/patch-io/patch-io-finops/)
+- [Patch Finops](https://apis.io/finops/patch-io/patch-io-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.patch.io/)
-- [Documentation](https://docs.patch.io/)
+- [Getting started](https://www.patch.io/webinars/climate-action-conversations-getting-started-in-the-voluntary-carbon-market)
 - [Pricing](https://www.patch.io/how-it-works)
 - [Blog](https://www.patch.io/blog)
+- [Security](https://www.patch.io/security)
+- [Trust centre](https://trust.patch.io/)
+- [Terms of service](https://www.patch.io/terms)
+- [Privacy policy](https://www.patch.io/privacy)
 - [Status](https://status.patch.io)
 
 ## API Evangelist rating
 
-**Kin Score 37.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 63.2 |
+| Contract quality | 71.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 23.7 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 27.3** — agent-aware
+**Agent readiness 33.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,7 +213,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -213,6 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
